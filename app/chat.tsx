@@ -38,7 +38,7 @@ export default function ChatPage() {
         setMessages([
             {
                 role: 'assistant',
-                content: 'Halo! 👋 Selamat datang di MindJournal. Saya di sini untuk mendengarkan dan menemanimu berefleksi. Bagaimana perasaanmu hari ini?',
+                content: 'Halo! 👋 Selamat datang di Curhatin. Saya di sini untuk mendengarkan dan menemanimu berefleksi. Bagaimana perasaanmu hari ini?',
                 timestamp: new Date(),
             },
         ]);
@@ -148,7 +148,7 @@ export default function ChatPage() {
                         <Leaf size={20} color="#2E7D6F" />
                     </View>
                     <View>
-                        <Text className="font-bold text-lg text-primary-dark">MindJournal</Text>
+                        <Text className="font-bold text-lg text-primary-dark">Curhatin</Text>
                         <Text className="text-xs text-primary">{isLoading ? 'Sedang mengetik...' : 'Online'}</Text>
                     </View>
                 </View>

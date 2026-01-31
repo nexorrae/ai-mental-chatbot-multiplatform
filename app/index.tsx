@@ -17,7 +17,7 @@ export default function LandingPage() {
                     <View className="w-full max-w-6xl mx-auto px-6 py-4 flex-row items-center justify-between">
                         <View className="flex-row items-center gap-2">
                             <Leaf size={24} color="#2E7D6F" />
-                            <Text className="text-xl font-bold text-primary-dark">MindJournal</Text>
+                            <Text className="text-xl font-bold text-primary-dark">Curhatin</Text>
                         </View>
 
                         {/* Desktop Menu */}
@@ -246,7 +246,7 @@ export default function LandingPage() {
                                 Your Control
                             </Text>
                             <Text className="text-text-light text-lg mb-8 leading-relaxed">
-                                We built MindJournal with privacy as the foundation, not an afterthought. Your mental wellness journey deserves complete confidentiality.
+                                We built Curhatin with privacy as the foundation, not an afterthought. Your mental wellness journey deserves complete confidentiality.
                             </Text>
 
                             <View className="gap-6">
@@ -317,7 +317,7 @@ export default function LandingPage() {
                             <View className="max-w-xs">
                                 <View className="flex-row items-center gap-2 mb-4">
                                     <Leaf size={24} color="#2E7D6F" />
-                                    <Text className="text-xl font-bold text-primary-dark">MindJournal</Text>
+                                    <Text className="text-xl font-bold text-primary-dark">Curhatin</Text>
                                 </View>
                                 <Text className="text-text-muted leading-relaxed">
                                     A safe space for daily reflection and mental wellness.
@@ -353,7 +353,7 @@ export default function LandingPage() {
 
                         <View className="border-t border-border pt-8 text-center">
                             <Text className="text-center text-text-muted text-sm">
-                                © 2026 MindJournal. Made with 💚 for mental wellness.
+                                © 2026 Curhatin. Made with 💚 for mental wellness.
                             </Text>
                         </View>
                     </View>
