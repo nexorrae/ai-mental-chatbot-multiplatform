@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Color Palette */
+        --color-primary: #2E7D6F;
+        --color-primary-light: #4DB3A4;
+        --color-primary-dark: #1E5A4F;
+        --color-secondary: #8BC4B8;
+        --color-accent: #C8E6C9;
+        --color-accent-soft: #E8F5E9;
+
+        /* Neutrals */
+        --color-background: #F5FAF8;
+        --color-surface: #FFFFFF;
+        --color-text: #1A3C34;
+        --color-text-light: #4A6B62;
+        --color-text-muted: #7A9B92;
+        --color-border: #D4E5E0;
+
+        /* Gradients */
+        --gradient-primary: linear-gradient(135deg, #2E7D6F 0%, #4DB3A4 100%);
+        --gradient-hero: linear-gradient(180deg, #F5FAF8 0%, #E8F5E9 100%);
+        --gradient-card: linear-gradient(145deg, #FFFFFF 0%, #F5FAF8 100%);
+
+        /* Shadows */
+        --shadow-sm: 0 1px 2px 0 rgba(30, 90, 79, 0.05);
+        --shadow-md: 0 4px 6px -1px rgba(30, 90, 79, 0.1), 0 2px 4px -2px rgba(30, 90, 79, 0.1);
+        --shadow-lg: 0 10px 15px -3px rgba(30, 90, 79, 0.1), 0 4px 6px -4px rgba(30, 90, 79, 0.1);
+        --shadow-xl: 0 20px 25px -5px rgba(30, 90, 79, 0.1), 0 8px 10px -6px rgba(30, 90, 79, 0.1);
+        --shadow-glow: 0 0 40px rgba(46, 125, 111, 0.15);
+    }
+
+    /* Base Styles for Web */
+    body {
+        background-color: var(--color-background);
+        color: var(--color-text);
+    }
+}
+
+@layer components {
+
+    /* Button Styles */
+    .btn {
+        @apply flex-row items-center justify-center gap-2 px-6 py-3 font-semibold rounded-lg transition-all;
+    }
+
+    .btn-primary {
+        background-image: var(--gradient-primary);
+        color: white;
+        box-shadow: var(--shadow-md);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .btn-secondary {
+        @apply bg-surface text-primary border-2 border-primary;
+    }
+
+    .btn-secondary:hover {
+        @apply bg-accent-soft;
+        transform: translateY(-2px);
+    }
+
+    .btn-lg {
+        @apply px-8 py-4 text-lg rounded-xl;
+    }
+}
+
+@layer utilities {
+    .text-gradient {
+        background-image: var(--gradient-primary);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    .shadow-soft {
+        box-shadow: var(--shadow-lg);
+    }
+}
